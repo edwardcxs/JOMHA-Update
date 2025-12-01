@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/Downloads_JOMGA PHOTO_JOMHA-Update_47b750af._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__6c0555ea._.js")
+R.c("server/chunks/ssr/0ff19_next_dist_esm_build_templates_app-page_43714984.js")
+R.c("server/chunks/ssr/[root-of-the-server]__93a870ac._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__dd0eb4a7._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__bf85c022._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__a5080774._.js")
+R.c("server/chunks/ssr/0ff19_next_dist_client_components_08e4b7b0._.js")
+R.c("server/chunks/ssr/0ff19_next_dist_client_components_builtin_forbidden_57cd1207.js")
+R.c("server/chunks/ssr/52afd_JOMHA-Update__next-internal_server_app__not-found_page_actions_8b46cfa1.js")
+R.m(9399)
+module.exports=R.m(9399).exports

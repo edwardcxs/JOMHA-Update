@@ -1,0 +1,3 @@
+module.exports=[73227,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(39105);a.n(d("[project]/Downloads/JOMGA PHOTO/JOMHA-Update/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},36039,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(39105);a.n(d("[project]/Downloads/JOMGA PHOTO/JOMHA-Update/node_modules/next/dist/client/components/builtin/global-error.js"))},58338,a=>{"use strict";a.i(73227);var b=a.i(36039);a.n(b)}];
+
+//# sourceMappingURL=0ff19_next_dist_client_components_builtin_global-error_4fa2fcb6.js.map

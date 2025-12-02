@@ -2,6 +2,7 @@
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
   "/gallery/page": "/gallery",
+  "/icon.svg/route": "/icon.svg",
   "/menu/page": "/menu",
   "/page": "/"
 }

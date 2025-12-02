@@ -46,6 +46,12 @@
       "namedRegex": "^/gallery(?:/)?$"
     },
     {
+      "page": "/icon.svg",
+      "regex": "^/icon\\.svg(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/icon\\.svg(?:/)?$"
+    },
+    {
       "page": "/menu",
       "regex": "^/menu(?:/)?$",
       "routeKeys": {},
